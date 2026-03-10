@@ -1,0 +1,2 @@
+# Rift-Whalers
+Lore repo
